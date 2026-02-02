@@ -1,3 +1,4 @@
+// Code-1
 // Simple Java program by a student
 // To check if I can go for a movie or not
 // Now taking input from user
@@ -48,7 +49,7 @@
 
 
 
-
+// Code-2
 // Simple Java program by a student
 // To print ID card details
 
@@ -77,7 +78,7 @@
 
 
 
-
+// Code-3
 // class Student{
 //     int id;
 //     String name;
@@ -118,7 +119,7 @@
 
 
 
-
+// Code-4
 // import java.util.Scanner;
 
 // public class Calculator {
@@ -164,4 +165,5 @@
 //         System.out.println("Result: " + r);
 //         sc.close();
 //     }
+
 // }
